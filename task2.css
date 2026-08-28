@@ -1,0 +1,18 @@
+css
+.red-text {
+    color: red;
+}
+
+.bold-text {
+    font-weight: bold;
+}
+
+.item1 { color: blue; }
+.subitem1 { color: green; }
+.subitem2 { color: orange; }
+
+.small { font-size: 10px; }
+.medium { font-size: 20px; }
+.large { font-size: 30px; }
+.xsmall { font-size: 8px; }
+.xlarge { font-size: 40px; }
